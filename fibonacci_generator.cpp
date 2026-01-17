@@ -10,7 +10,7 @@ int main(){
 		cout << "1) n suku\n";
 		cout << "2) sampai <= m\n";
 		cout << "3) exit\n";
-		cout << "Pilihan :"; cin >> pilihan;
+		cout << "Pilih: "; cin >> pilihan;
 		if(pilihan == 1) {
 			cout << "Masukkan n: "; cin >> n;
 			if (n<= 0){
@@ -47,3 +47,4 @@ int main(){
 	} while (pilihan != 3);
 	return 0;
 }
+
